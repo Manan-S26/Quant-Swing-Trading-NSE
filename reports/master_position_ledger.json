@@ -1,14 +1,10 @@
 {
   "_stats": {
-    "realized_pnl": -11852.82
+    "realized_pnl": -5148.72
   },
   "Supertrend/ICICIBANK": {
     "qty": 37,
     "entry_price": 1342.8
-  },
-  "Supertrend/BHARTIARTL": {
-    "qty": 27,
-    "entry_price": 1810.5
   },
   "Black Swan/BAJAJFINSV/BAJFINANCE": {
     "qty": 27,
